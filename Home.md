@@ -1,27 +1,26 @@
-This is a landing page for the work-in-progress game engine project which will transition to a more game development focussed project when the engine is in a suitable state. I hope to record progress in this engine in a devlog-style manner which can later be used to create a visual developer log of what was done and core design choices throughout. 
+# 👋 Welcome!
 
-This wiki is designed to track documentation for design choices since most ideas are higher-level in game development which will sit here. I will be continually updating this wiki rather than creating adhoc `README.md` files within the repository. This will likely be a messy wiki until I revise it in the future so __apologise in advance__.
+This is the landing page for a SDL C++ game engine and development project. This project will also be monitored and logged for future devlog production for visualisation an end-to-end showcase of what was done by tracking design choices throughout.
 
-# Project Overview
+This wiki provides a static written form for development progress and notes rather than writing adhoc internal repository documentation. This is quite vague but allows for compiling and connecting major decisions along the road to creating a dream game.
 
-This project seeks to develop a 2D Game Engine using C++ and SDL for low-level architecture design. To aid its development a simple game will be made alongside it and will later transition into a more detailed passion project that will be behind closed doors.
+## Overview
 
-## Project Goals
+This project seeks to develop a 2D game using SDL and C++ for a low-level implementation from (almost) scratch. This is broken into two components: a light-weight game engine and series of increasingly complex games. This may likely transition to closed doors when completing more complex projects in the future.
 
-### Game Engine Development
+### Game Engine
 
-Game engines are quite a complex computer science challenge dabbling in most areas of the profession with many smaller obstacles which I find very interesting. As such I hope to create a simple engine which can serve a complex game that was made with little to no external libraries (other than industry standards such as `EnTT`).
+Game engines give a multitude of impressive computer science challenges that are interesting to address and implement personally. In most cases, all work will be done independently but for some components such as an internal ECS, then 3rd party libraries may be considered. This component of work is broken into the following parts:
+
+- Operating system operability and hardware access
+- Game loop implementation and dynamic management
+- Entity-Component System (ECS) development
+- Rendering and audio serving
 
 ### Game Development
 
-Game development also introduces more challenges on top with interesting mathematical and programmatic problems. This will be developed on the side of the game engine. As such a simple first-test game will be developed:
+Extending from the game engine, a game in of itself presents many worthwhile challenges. A series of games are proposed that will increase in difficulty over time with new features such as game-saving to a point of commercial sale.
 
-- Asteroids
-
-### Passion Project
-
-Using the intermediate game as a launching point, this will transition into a more complex game that I hope to build out with end-to-end game development processes maintaining an Agile environment and consistent attention so this will see the light of day.
-
------
-
-I will be sure to update this as I go.
+- __Pong__: A simple implementation making use of all game engine features. Potentially extending this to a multiplayer will be considered.
+- __Asteroids__: Building upon the previous game with more mathematics and physics with "open world" multiplayer.
+- __Passion Project__: A larger scale game ready for commercial sale. This requires a lot of work and is the end goal of this project.
