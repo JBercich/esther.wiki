@@ -21,6 +21,6 @@ Game engines give a multitude of impressive computer science challenges that are
 
 Extending from the game engine, a game in of itself presents many worthwhile challenges. A series of games are proposed that will increase in difficulty over time with new features such as game-saving to a point of commercial sale.
 
-- __Pong__: A simple implementation making use of all game engine features. Potentially extending this to a multiplayer will be considered.
+- __Pong__: A simple implementation making use of all game engine features. Multiplayer will be considered.
 - __Asteroids__: Building upon the previous game with more mathematics and physics with "open world" multiplayer.
 - __Passion Project__: A larger scale game ready for commercial sale. This requires a lot of work and is the end goal.
