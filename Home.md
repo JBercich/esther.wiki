@@ -23,4 +23,4 @@ Extending from the game engine, a game in of itself presents many worthwhile cha
 
 - __Pong__: A simple implementation making use of all game engine features. Potentially extending this to a multiplayer will be considered.
 - __Asteroids__: Building upon the previous game with more mathematics and physics with "open world" multiplayer.
-- __Passion Project__: A larger scale game ready for commercial sale. This requires a lot of work and is the end goal of this project.
+- __Passion Project__: A larger scale game ready for commercial sale. This requires a lot of work and is the end goal.
