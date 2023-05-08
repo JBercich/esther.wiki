@@ -1,4 +1,4 @@
-# 👋 Welcome!
+# Welcome 👋
 
 This is the landing page for a SDL C++ game engine and development project. This project will also be monitored and logged for future devlog production for visualisation an end-to-end showcase of what was done by tracking design choices throughout.
 
